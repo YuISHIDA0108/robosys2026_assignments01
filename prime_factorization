@@ -1,0 +1,28 @@
+#!/usr/bin/env python3
+# SPDX-FileCopyrightText: 2026 Yu Ishida
+# SPDX-License-Identifier: BSD-3-Clause
+import sys
+
+for line in sys.stdin:
+    inputNum = line.strip()
+    if not inputNum:
+        continue
+    try:
+        num = int(inputNum)
+    except ValueError:
+        print(f"invalid integer: {inputNum}", file=sys.stderr)
+        sys.exit(1)
+
+    num = int(inputNum)
+    primeNum = []
+    i = 2
+
+    while num > 1:
+        if num%i == 0:
+            primeNum.append(i)
+            num //= i
+            i = 2
+        else:
+            i += 1
+
+    print(" ".join(map(str, primeNum)))
