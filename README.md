@@ -20,24 +20,21 @@ $ cd robosys2026_assignments01
 ```bash
 $ chmod +x prime_factorization test.bash
 ```
+
 整数の例：
-＜入力＞
 ```bash
 $ echo "100" | ./prime_factorization
 ```
 
-＜出力＞
 ```text
 2 2 5 5
 ```
 
 複数行の入力：
-＜入力＞
 ```bash
 $ printf "12\n9\n" | ./prime_factorization
 ```
 
-＜出力＞
 ```bash
 2 2 3
 3 3
